@@ -21,3 +21,7 @@ I took the keywords attached to 49 academic articles and asked which keywords te
 The analysis suggests that this set of articles is organized around a few broad themes, such as organizational behavior, effectiveness, structure, and management, with many narrower topics attached to them. For someone mapping the field, those hub keywords are the best starting points.
 
 Two limits apply. The data covers only 49 articles, so the rankings could change with more articles. I also did only light cleaning (lowercasing). Keywords that mean nearly the same thing but are worded differently, such as "management" and "management science," are counted as separate nodes, which may split some of the strength between them.
+
+
+
+**AI use disclosure:** I used Claude Sonnet 5.5 (Anthropic) for this project. I used it during development of the project,and troubleshoot Git and GitHub setup. I reviewed the results and the report before submitting.
