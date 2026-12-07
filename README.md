@@ -29,3 +29,8 @@ pip install pandas networkx matplotlib nltk jupyter
 ```
 
 Then open `notebook.ipynb` from the repository root and run all cells. The data is loaded with the relative path `data/keywords_data.csv`, so the notebook must be run from the root folder.
+
+
+
+
+**AI use disclosure:** I used Claude Sonnet 5.5 (Anthropic) for this project. I used it during development of the project,and troubleshoot Git and GitHub setup. I reviewed the results and the report before submitting.
